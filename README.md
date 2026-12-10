@@ -79,3 +79,21 @@ University of Niagara Falls Canada
 ![Learning Curve](images/learning-curve.png)
 
 
+### Manufacturing Quality Classification
+
+Machine learning project predicting manufacturing quality
+tiers using Logistic Regression and Neural Networks.
+
+**Highlights:**
+- Analyzed 1,000 manufacturing records
+- Achieved 93% test accuracy
+- Compared multiple neural network architectures
+- Evaluated model performance and class imbalance
+
+**Tools:** Python, Pandas, Scikit-learn, Matplotlib
+
+[![GitHub](https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github)](https://github.com/Zeelkumar/manufacturing-quality-classification)
+
+
+
+
